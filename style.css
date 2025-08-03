@@ -1,0 +1,53 @@
+.carrete{
+    heigth:300px;
+}
+
+.img-fija {
+  width: 100%;          
+  height: 200px;        
+  object-fit: cover;    
+}
+.impacto{
+    margin-top: 40px;
+    margin-right: 300px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+
+}
+.Objetivos{
+    display: flex;
+    flex-direction: column;
+}
+.impacto img{
+    width: 600px;
+    height: 600px;
+}
+.Procedimiento{
+    padding: 30px;
+}
+.Formulario{;
+    margin-right: 80px;
+margin-bottom: 20px;
+margin-left: 80px
+}
+.reformas{
+    padding:30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.reformas-1{
+    text-align: center;
+}
+.tramite{
+    width: 700px;
+    height: 444px;
+}
+.Formulario-1{
+    display: flex;
+    flex-direction: row;
+    
+}
